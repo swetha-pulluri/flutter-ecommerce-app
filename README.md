@@ -37,21 +37,37 @@ This project demonstrates API integration, Provider state management, responsive
 # 📸 Screenshots
 
 ## 🏠 Home Screen
-(Add screenshot here)
 
-## 📄 Product Details
-(Add screenshot here)
-
-## 🛒 Cart Screen
-(Add screenshot here)
-
-## 💳 Checkout Screen
-(Add screenshot here)
-
-## 🌙 Dark Mode
-(Add screenshot here)
+![Home](screenshots/home.png)
 
 ---
+
+## 📄 Product Details
+
+![Details 1](screenshots/details1.png)
+
+![Details 2](screenshots/details2.png)
+
+---
+
+## 🛒 Cart Screen
+
+![Cart](screenshots/cart.png)
+
+---
+
+## 💳 Checkout Screen
+
+![Checkout](screenshots/checkout.png)
+
+---
+
+## 🌙 Dark Mode
+
+![Dark Mode](screenshots/darkmode.png)
+
+---
+
 
 # 🚀 Getting Started
 
